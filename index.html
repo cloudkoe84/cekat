@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Sistem Pencatatan Kehadiran Digital</title>
+  <title>CEKAT - Catatan Elektronik Kehadiran Acara Terpadu</title>
   <meta name="theme-color" content="#059669" />
 
   <!-- PWA Manifest via Data URI (1-File Mandate) -->
@@ -736,9 +736,9 @@
     // =========================================================================
     // KONFIGURASI DEPLOYMENT & SUPABASE
     // =========================================================================
-    const IS_PREVIEW = true; // Ubah menjadi false SAAT DEPLOY agar mode preview & data dummy hilang dan terhubung 100% ke Supabase
-    const SUPABASE_URL = "URL_SUPABASE_ANDA";
-    const SUPABASE_ANON_KEY = "ANON_KEY_ANDA";
+    const IS_PREVIEW = false; // Ubah menjadi false SAAT DEPLOY agar mode preview & data dummy hilang dan terhubung 100% ke Supabase
+    const SUPABASE_URL = "https://mgkxtsovnmcxwdescwzg.supabase.co";
+    const SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Im1na3h0c292bm1jeHdkZXNjd3pnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTY2MjY4OTEsImV4cCI6MjExMjIwMjg5MX0.EymuH-xpfNnBdc7rFwnH2hweSTXs0-aLyM1lapKOzGc";
 
     // Inisialisasi Client Supabase hanya ketika IS_PREVIEW = false
     const supabase = (!IS_PREVIEW && SUPABASE_URL !== "URL_SUPABASE_ANDA")
